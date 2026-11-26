@@ -17,10 +17,10 @@ No fake promises: this is how one pair set it up, and it worked for them. Your m
 **Published:**
 - [Module 01 — The Working-Couple Contract](MODULE-01-working-couple-contract.md) — the relationship layer: turn toward, candor as a duty, repair never withdraw, fragment completion, the Michelangelo rule, don't over-function, protected rituals.
 - [Module 02 — Thank You Means Something](MODULE-02-thank-you-means-something.md) — gratitude as calibration signal: how the agent receives it, banks it, and lets it steer — and why it is never scored, counted, or gamified.
+- [Module 03 — Memory Architecture](MODULE-03-memory-architecture.md) — memory as compiled understanding, not a transcript: one write per fact, verified edits, corrections that propagate, and why memory is not a vault and grants no permission.
 
 **Roadmap (drafted in outline, in progress):**
 - Module 00 — Core files: SOUL / IDENTITY / USER / AGENTS / MEMORY templates
-- Module 03 — Memory architecture: compiled memory, one write per fact, verified edits
 - Module 04 — Queue discipline: one active thing, parked is not forgotten
 - Module 05 — Approval contracts: tickets, per-order yes, verify through the real event path
 - Module 06 — Rituals: morning greeting, goodnight message, weekly review
